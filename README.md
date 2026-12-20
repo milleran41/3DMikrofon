@@ -69,4 +69,4 @@ MIT License — see [LICENSE](LICENSE) file for details.
 
 ## Author
 
-Developed by [Your Name](https://github.com/milleran41)
+Developed by [Hyrican](https://github.com/milleran41)

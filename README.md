@@ -35,8 +35,11 @@ Useful for people recovering from stroke or working on speech clarity. Record, l
 3. **Run** `3DMikrofon.exe` — the program will automatically create a shortcut on your desktop
 4. **Hold** the microphone button and speak
 5. **Release** to hear your recording
-6. **Drag** the window anywhere on your screen
+6. **Drag** the window anywhere on your screen by **holding the RIGHT mouse button** and moving
 7. **Click** the ✕ button to close
+
+### SmartScreen Warning
+Windows may show a blue screen saying "Windows protected your PC". This is normal for unsigned applications. Click **"More info"** → **"Run anyway"** to proceed.
 
 ## Installation
 

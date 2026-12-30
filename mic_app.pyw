@@ -8,6 +8,7 @@ import os
 import sys
 import subprocess
 from pathlib import Path
+import atexit
 
 class MicApp:
     def __init__(self, root):
@@ -29,7 +30,10 @@ class MicApp:
         self.recording = False
         self.audio_data = []
         self.samplerate = 44100
-        self.temp_file = os.path.join(tempfile.gettempdir(), "mic_record.wav")
+        fd, self.temp_file = tempfile.mkstemp(suffix=".wav", prefix="mic_record_")
+        os.close(fd)
+        # Удаляем временный файл при выходе
+        atexit.register(lambda p=self.temp_file: os.path.exists(p) and os.remove(p))
 
         self.canvas = tk.Canvas(root, width=160, height=160,
                                 bg="#1e1e1e", highlightthickness=0)

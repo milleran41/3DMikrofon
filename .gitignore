@@ -1,29 +1,16 @@
-# --- PyInstaller (сборки) ---
-dist/
-build/
-*.spec
-
-# --- Python ---
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
+*.pyc
+*.pyo
+build/
+dist/
+*.spec
+*.lnk
+mic_record_*.wav
+*.wav
+.venv/
 venv/
 env/
-.venv/
-
-# --- Среды разработки (VS Code, PyCharm) ---
-.idea/
-.vscode/
-*.swp
-*.swo
-
-# --- Windows ---
+.env
 Thumbs.db
-desktop.ini
-
-# --- Твой отладочный лог ---
-mic_shortcut_log.txt
-# --- Архивы для раздачи ---
+Desktop.ini
 *.zip
